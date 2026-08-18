@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Skill(claude-api)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(ngrok version *)",
+      "Bash(npm run *)",
+      "Bash(ngrok http *)",
+      "Bash(ngrok config *)",
+      "Bash(npm root *)",
+      "PowerShell(ngrok http *)",
+      "PowerShell(Get-Content *)",
+      "Read(//c/Users/Atila/AppData/Roaming/npm/node_modules/ngrok/bin/**)",
+      "Read(//c/Users/Atila/AppData/Roaming/npm/node_modules/ngrok/**)",
+      "PowerShell(& \"C:\\\\Users\\\\Atila\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\ngrok\\\\bin\\\\ngrok.exe\" version)",
+      "PowerShell(& \"C:\\\\Users\\\\Atila\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\ngrok\\\\bin\\\\ngrok.exe\" config add-authtoken 3HL2JoQdH8llJLqNV57la1tUlMe_2qaTcgbC5vK2Y1PVNDbuk)",
+      "Bash(curl *)",
+      "Bash(python3 -c ' *)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}
